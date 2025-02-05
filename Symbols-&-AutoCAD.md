@@ -45,6 +45,8 @@ The default lineweight is probably set to 0.25mm.
 > ![image](https://github.com/user-attachments/assets/9e45e6cf-aa6f-4ae7-89df-45a6263e904a)
 
 ## Revision Clouds
+> Annotate > Markup > Revision Cloud > Rectangle
+>
 > Adjust the arc length of the revision cloud:
 >
 > ![image](https://github.com/user-attachments/assets/37316cab-dbfd-4909-83ea-a5fbd56d8752)
