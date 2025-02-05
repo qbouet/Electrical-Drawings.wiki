@@ -29,4 +29,4 @@ Then set the default to desired lineweight (e.g. 0.0mm).
 | `BGNIMPORT`  | Create a DWG file and enter command to convert DNG to DWG                          | |
 | `QSELECT`    | To select all objects that meet a condition (e.g. all objects that are colour Cyan)| |
 | `LAYER`      | To edit layers                                                                     | https://help.autodesk.com/view/ACD/2021/ENU/?guid=GUID-B297EBD9-D68C-47E1-87CE-1B3798496599|
-| `SETBYLAYER` | To set colour of block/object to layer colour                                      | |
+| `SETBYLAYER` | To set colour, lineweight, etc. of block/object to layer colour                                      | |
