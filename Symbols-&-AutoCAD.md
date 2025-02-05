@@ -20,7 +20,6 @@ The colours used in your drawing are possibly not index colours (e.g. color 4).
 The default lineweight is probably set to 0.25mm.
 
 **SOLUTION:** Home > Properties > thickness/lineweight dropdown menu > Lineweight settings
-
 Then set the default to desired lineweight (e.g. 0.0mm).
 
 ## Commands
