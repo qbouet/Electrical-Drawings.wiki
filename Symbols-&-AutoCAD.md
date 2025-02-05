@@ -13,14 +13,22 @@
 
 The colours used in your drawing are possibly not index colours (e.g. color 4). 
 
-**SOLUTION:** Use `LAYER` or `QSELECT` to change the colours. Avoid individually editing the blocks (with `Edit Block`) when changing colours by setting the block colour to its respective layer colour with `SETBYLAYER` command (then click `Enter` key twice).
+**SOLUTION:**
+
+> Use `LAYER` or `QSELECT` to change the colours. Avoid individually editing the blocks (with `Edit Block`) when changing colours by setting the block colour to its respective layer colour with `SETBYLAYER` command (then click `Enter` key twice).
 
 ### Lineweight not matching the `Model` layout?
 
 The default lineweight is probably set to 0.25mm.
 
-**SOLUTION:** Home > Properties > thickness/lineweight dropdown menu > Lineweight settings
-Then set the default to desired lineweight (e.g. 0.0mm).
+**SOLUTION:**
+>
+> Home > Properties > thickness/lineweight dropdown menu > Lineweight settings
+>
+> Then set the default to desired lineweight (e.g. 0.0mm).
+>
+> ![image](https://github.com/user-attachments/assets/d52ede82-b7d7-4455-a704-b0187b45dcb4)
+
 
 ## Commands
 
