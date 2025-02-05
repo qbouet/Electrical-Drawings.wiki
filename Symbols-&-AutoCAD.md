@@ -12,7 +12,7 @@
 
 ### Not printing monochrome? Colours still showing on PDF?
 
-The colours used in your drawing are possibly not index colours (e.g. color 4). Use `LAYER` or `QSELECT` to change the colours. Avoid individually editing the blocks (with `Edit Block`) when changing colours by setting the block colour to its respective layer colour with `SETBYLAYER` command.
+The colours used in your drawing are possibly not index colours (e.g. color 4). Use `LAYER` or `QSELECT` to change the colours. Avoid individually editing the blocks (with `Edit Block`) when changing colours by setting the block colour to its respective layer colour with `SETBYLAYER` command (then click `Enter` key twice).
 
 ### Lineweight not matching the `Model` layout?
 
