@@ -7,18 +7,19 @@
 * Right-click object and `edit block` to edit `text height` and `colour` of objects within a block.
 
 ## Printing to PDF
-
-![printing in autocad](https://github.com/user-attachments/assets/1275bf89-f6ae-47d4-84ce-1b5746a69c00)
+![printing in autocad](https://github.com/user-attachments/assets/6256b5b3-3206-488d-a87a-c4f0f07e6392)
 
 ### Not printing monochrome? Colours still showing on PDF?
 
-The colours used in your drawing are possibly not index colours (e.g. color 4). Use `LAYER` or `QSELECT` to change the colours. Avoid individually editing the blocks (with `Edit Block`) when changing colours by setting the block colour to its respective layer colour with `SETBYLAYER` command (then click `Enter` key twice).
+The colours used in your drawing are possibly not index colours (e.g. color 4). 
+
+**SOLUTION:** Use `LAYER` or `QSELECT` to change the colours. Avoid individually editing the blocks (with `Edit Block`) when changing colours by setting the block colour to its respective layer colour with `SETBYLAYER` command (then click `Enter` key twice).
 
 ### Lineweight not matching the `Model` layout?
 
 The default lineweight is probably set to 0.25mm.
 
-Solution: Home > Properties > thickness/lineweight dropdown menu > Lineweight settings
+**SOLUTION:** Home > Properties > thickness/lineweight dropdown menu > Lineweight settings
 
 Then set the default to desired lineweight (e.g. 0.0mm).
 
