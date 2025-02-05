@@ -2,7 +2,7 @@
 
 # AutoCAD
 
-## Tips
+## Basics
 * Right-click object and open properties to edit `text height` and `colour`.
 * Right-click object and `edit block` to edit `text height` and `colour` of objects within a block.
 
