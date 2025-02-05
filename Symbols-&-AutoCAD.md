@@ -29,6 +29,12 @@ The default lineweight is probably set to 0.25mm.
 >
 > ![image](https://github.com/user-attachments/assets/d52ede82-b7d7-4455-a704-b0187b45dcb4)
 
+## Lines
+
+### Extending Dashes for Dashed Lines
+
+> Home > Properties > Linetype dropdown menu > Other > Show details > Global scale factor
+> ![image](https://github.com/user-attachments/assets/5b676143-f00f-43fc-8bde-a5ca2a9a0093)
 
 ## Commands
 
