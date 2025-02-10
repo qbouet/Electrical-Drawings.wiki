@@ -1,23 +1,23 @@
-## Basics
+# Basics
 * Right-click object and open properties to edit `text height` and `colour`.
 * Right-click object and `edit block` to edit `text height` and `colour` of objects within a block.
 
-## Printing to PDF
+# Printing to PDF
 ![printing in autocad](https://github.com/user-attachments/assets/6256b5b3-3206-488d-a87a-c4f0f07e6392)
 
-### Not printing monochrome? Colours still showing on PDF?
+## Not printing monochrome? Colours still showing on PDF?
 
 The colours used in your drawing are possibly not index colours (e.g. color 4). 
 
-**SOLUTION:**
+###**SOLUTION:**
 
 > Use `LAYER` or `QSELECT` to change the colours. Avoid individually editing the blocks (with `Edit Block`) when changing colours by setting the block colour to its respective layer colour with `SETBYLAYER` command (then click `Enter` key twice).
 
-### Lineweight not matching the `Model` layout?
+## Lineweight not matching the `Model` layout?
 
 The default lineweight is probably set to 0.25mm.
 
-**SOLUTION:**
+###**SOLUTION:**
 >
 > Home > Properties > thickness/lineweight dropdown menu > Lineweight settings
 >
@@ -25,9 +25,9 @@ The default lineweight is probably set to 0.25mm.
 >
 > ![image](https://github.com/user-attachments/assets/d52ede82-b7d7-4455-a704-b0187b45dcb4)
 
-## Lines
+# Lines
 
-### Extending Dashes for Dashed Lines
+## Extending Dashes for Dashed Lines
 
 > Home > Properties > Linetype dropdown menu > Other > Show details > Global scale factor
 >
@@ -39,21 +39,21 @@ or
 > See video:
 > [https://www.youtube.com/watch?v=fl1AmbMGGh4](https://www.youtube.com/watch?v=fl1AmbMGGh4)
 
-## Cursor
+# Cursor
 
-### Snapmode
+## Snapmode
 > Toggle `Snap mode` to turn ON/OFF the cursor jumping from grid point to grid point when drawing.
 >
 > ![image](https://github.com/user-attachments/assets/9e45e6cf-aa6f-4ae7-89df-45a6263e904a)
 
-## Revision Clouds
+# Revision Clouds
 > Annotate > Markup > Revision Cloud > Rectangle
 >
 > Adjust the arc length of the revision cloud:
 >
 > ![image](https://github.com/user-attachments/assets/37316cab-dbfd-4909-83ea-a5fbd56d8752)
 
-## Commands
+# Commands
 
 | Command         | Usage                                                                              | References |
 | --------------- | ---------------------------------------------------------------------------------- |------ |
