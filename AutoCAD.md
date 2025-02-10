@@ -1,6 +1,7 @@
 # Basics
 * Right-click object and open properties to edit `text height` and `colour`.
 * Right-click object and `edit block` to edit `text height` and `colour` of objects within a block.
+* Hold `SHIFT` and left-click object to unselect.
 
 # Printing to PDF
 ![printing in autocad](https://github.com/user-attachments/assets/6256b5b3-3206-488d-a87a-c4f0f07e6392)
