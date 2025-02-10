@@ -9,7 +9,7 @@
 
 The colours used in your drawing are possibly not index colours (e.g. color 4). 
 
-###**SOLUTION:**
+**SOLUTION:**
 
 > Use `LAYER` or `QSELECT` to change the colours. Avoid individually editing the blocks (with `Edit Block`) when changing colours by setting the block colour to its respective layer colour with `SETBYLAYER` command (then click `Enter` key twice).
 
@@ -17,7 +17,7 @@ The colours used in your drawing are possibly not index colours (e.g. color 4).
 
 The default lineweight is probably set to 0.25mm.
 
-###**SOLUTION:**
+**SOLUTION:**
 >
 > Home > Properties > thickness/lineweight dropdown menu > Lineweight settings
 >
