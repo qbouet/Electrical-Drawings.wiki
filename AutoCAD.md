@@ -4,7 +4,7 @@
 * Hold `SHIFT` and left-click object to unselect.
 
 # Printing to PDF
-![printing in autocad](https://github.com/user-attachments/assets/6256b5b3-3206-488d-a87a-c4f0f07e6392)
+> ![printing in autocad](https://github.com/user-attachments/assets/6256b5b3-3206-488d-a87a-c4f0f07e6392)
 
 ## Not printing monochrome? Colours still showing on PDF?
 
