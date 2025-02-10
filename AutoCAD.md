@@ -33,6 +33,12 @@ The default lineweight is probably set to 0.25mm.
 >
 > ![image](https://github.com/user-attachments/assets/5b676143-f00f-43fc-8bde-a5ca2a9a0093)
 
+or
+
+> Use the `LTS (LTSCALE)` command (linetype scale).
+> See video:
+> [https://www.youtube.com/watch?v=fl1AmbMGGh4](https://www.youtube.com/watch?v=fl1AmbMGGh4)
+
 ## Cursor
 
 ### Snapmode
