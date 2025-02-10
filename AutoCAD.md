@@ -55,10 +55,10 @@ or
 
 ## Commands
 
-| Command      | Usage                                                                              | References |
-| ------------ | ---------------------------------------------------------------------------------- |------ |
-| `BGNIMPORT`  | Create a DWG file and enter command to convert DNG to DWG                          | |
-| `QSELECT`    | To select all objects that meet a condition (e.g. all objects that are colour Cyan)| |
-| `LAYER`      | To edit layers                                                                     | [https://help.autodesk.com/view/ACD/2021/ENU/?guid=GUID-B297EBD9-D68C-47E1-87CE-1B3798496599](https://help.autodesk.com/view/ACD/2021/ENU/?guid=GUID-B297EBD9-D68C-47E1-87CE-1B3798496599)|
-| `SETBYLAYER` | To set colour, lineweight, etc. of block/object to layer colour                                      | |
+| Command         | Usage                                                                              | References |
+| --------------- | ---------------------------------------------------------------------------------- |------ |
+| `BGNIMPORT`     | Create a DWG file and enter command to convert DNG to DWG                          | |
+| `QSELECT`       | To select all objects that meet a condition (e.g. all objects that are colour Cyan)| |
+| `LAYER`         | To edit layers                                                                     | [https://help.autodesk.com/view/ACD/2021/ENU/?guid=GUID-B297EBD9-D68C-47E1-87CE-1B3798496599](https://help.autodesk.com/view/ACD/2021/ENU/?guid=GUID-B297EBD9-D68C-47E1-87CE-1B3798496599)|
+| `SETBYLAYER`    | To set colour, lineweight, etc. of block/object to layer colour                                      | |
 | `LTS (LTSCALE)` | To change scale of linetype | [https://www.youtube.com/watch?v=fl1AmbMGGh4](https://www.youtube.com/watch?v=fl1AmbMGGh4) |
