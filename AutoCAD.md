@@ -90,3 +90,4 @@ or
 | `SETBYLAYER`    | To set colour, lineweight, etc. of block/object to layer colour                                      | |
 | `LTS (LTSCALE)` | To change scale of linetype | [https://www.youtube.com/watch?v=fl1AmbMGGh4](https://www.youtube.com/watch?v=fl1AmbMGGh4) |
 | `ZOOMFACTOR`    | Set zooming factor          ||
+| `PICKAUTO`      | Set window selection type (e.g. box, lasso) ||
