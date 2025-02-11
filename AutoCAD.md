@@ -45,7 +45,7 @@ or
 ## Snapmode
 > Toggle `Snap mode` to turn ON/OFF the cursor jumping from grid point to grid point when drawing.
 >
-> ![image](https://github.com/user-attachments/assets/9e45e6cf-aa6f-4ae7-89df-45a6263e904a)
+> ![image](https://github.com/user-attachments/assets/421964e2-04ee-4447-8d21-4527dc3e477a)
 
 ## Object Snap
 > Toggle `Object Snap` to turn ON/OFF objects from snapping to green square when placing.
