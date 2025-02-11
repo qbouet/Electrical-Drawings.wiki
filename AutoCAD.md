@@ -45,8 +45,7 @@ or
 ## Window Selection Type
 > Use `PICKAUTO` command and type "1" for box selection.
 >
-> 
-![image](https://github.com/user-attachments/assets/5114dd32-29f4-4d01-8a74-589ec7c51043)
+> ![image](https://github.com/user-attachments/assets/5114dd32-29f4-4d01-8a74-589ec7c51043)
 
 > Use `PICKAUTO` command and type "4" for lasso selection.
 >
