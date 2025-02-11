@@ -42,6 +42,17 @@ or
 
 # Mouse
 
+## Window Selection Type
+> Use `PICKAUTO` command and type "1" for box selection.
+>
+> 
+![image](https://github.com/user-attachments/assets/5114dd32-29f4-4d01-8a74-589ec7c51043)
+
+> Use `PICKAUTO` command and type "4" for lasso selection.
+>
+> ![image](https://github.com/user-attachments/assets/a561236d-9db7-49da-b3d2-ad3a68ddedc1)
+
+
 ## Snapmode
 > Toggle `Snap mode` to turn ON/OFF the cursor jumping from grid point to grid point when drawing.
 >
