@@ -47,6 +47,11 @@ or
 >
 > ![image](https://github.com/user-attachments/assets/9e45e6cf-aa6f-4ae7-89df-45a6263e904a)
 
+## Object Snap
+> Toggle `Object Snap` to turn ON/OFF objects from snapping to green square when placing.
+>
+> ![image](https://github.com/user-attachments/assets/c4257a3f-4b04-43b4-bc01-84a68d4fc206)
+
 ## Zoom
 > Set zooming factor with `ZOOMFACTOR` command (default is 60).
 
