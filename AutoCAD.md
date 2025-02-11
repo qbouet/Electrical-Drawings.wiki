@@ -40,12 +40,23 @@ or
 > See video:
 > [https://www.youtube.com/watch?v=fl1AmbMGGh4](https://www.youtube.com/watch?v=fl1AmbMGGh4)
 
-# Cursor
+# Mouse
 
 ## Snapmode
 > Toggle `Snap mode` to turn ON/OFF the cursor jumping from grid point to grid point when drawing.
 >
 > ![image](https://github.com/user-attachments/assets/9e45e6cf-aa6f-4ae7-89df-45a6263e904a)
+
+## Zoom
+> Set zooming factor with `ZOOMFACTOR` command (default is 60).
+
+## Copy/paste objects at different coordinates
+> 1. Use the command "Copy with base point"(CTRL+Shift+C);
+> 2. Input the coordinates (0,0,0) for the base point or click.
+> 3. Paste from clipboard (CTRL+V).
+> 4. Input the coordinates (0,0,0).
+>
+> For more details see: [How to copy / paste objects are in different position, at different coordinates in AutoCAD Products](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Copy-Paste-objects-are-in-different-position-at-different-coordinates-in-Advance-Steel.html#:~:text=When%20use%20Copy%20to%20clipboard,(CTRL%2BV)%20command.)
 
 # Revision Clouds
 > Annotate > Markup > Revision Cloud > Rectangle
@@ -63,3 +74,4 @@ or
 | `LAYER`         | To edit layers                                                                     | [https://help.autodesk.com/view/ACD/2021/ENU/?guid=GUID-B297EBD9-D68C-47E1-87CE-1B3798496599](https://help.autodesk.com/view/ACD/2021/ENU/?guid=GUID-B297EBD9-D68C-47E1-87CE-1B3798496599)|
 | `SETBYLAYER`    | To set colour, lineweight, etc. of block/object to layer colour                                      | |
 | `LTS (LTSCALE)` | To change scale of linetype | [https://www.youtube.com/watch?v=fl1AmbMGGh4](https://www.youtube.com/watch?v=fl1AmbMGGh4) |
+| `ZOOMFACTOR`    | Set zooming factor          ||
