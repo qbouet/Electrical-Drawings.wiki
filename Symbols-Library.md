@@ -1,3 +1,5 @@
+# Electrical
+
 | Symbol | Definition |
 | -------- | ------- |
 |<img src="https://github.com/user-attachments/assets/e2f1732f-88eb-4c44-9d3d-41255d2acf8b" width="200" >| circuit breaker |
