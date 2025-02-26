@@ -76,6 +76,10 @@ or
 ## Paper & Model Space
 > Double-click anywhere in viewport to toggle between `PAPER` and `MODEL` space.
 > This will allow objects from the `PAPER` space (or the `MODEL` space) to be selected.
+> Alternatively, click the toggle as shown below:
+>
+> ![image](https://github.com/user-attachments/assets/0dc09adc-8d42-44dc-a8c1-2f910ee06608)
+
 
 # Revision Clouds
 > Annotate > Markup > Revision Cloud > Rectangle
