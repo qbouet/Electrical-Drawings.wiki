@@ -73,6 +73,10 @@ or
 >
 > For more details see: [How to copy / paste objects are in different position, at different coordinates in AutoCAD Products](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Copy-Paste-objects-are-in-different-position-at-different-coordinates-in-Advance-Steel.html#:~:text=When%20use%20Copy%20to%20clipboard,(CTRL%2BV)%20command.)
 
+## Paper & Model Space
+> Double-click anywhere in viewport to toggle between `PAPER` and `MODEL` space.
+> This will allow objects from the `PAPER` space (or the `MODEL` space) to be selected.
+
 # Revision Clouds
 > Annotate > Markup > Revision Cloud > Rectangle
 >
