@@ -11,4 +11,8 @@ Toggle `Drawing Tools` tab:
 Hide boxes/squares by toggling `Show Results Layer`:
 > ![image](https://github.com/user-attachments/assets/b147c87a-f77b-4c0f-bd67-8bd35321bbca)
 
+Rotate graphical object:
+> ![image](https://github.com/user-attachments/assets/9642cb3c-a5f1-45f2-8c16-bdabdd985695)
+
+
 
