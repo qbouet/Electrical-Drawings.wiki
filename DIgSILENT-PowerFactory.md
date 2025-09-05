@@ -14,6 +14,11 @@ Hide boxes/squares by toggling `Show Results Layer`:
 Rotate graphical object:
 > ![image](https://github.com/user-attachments/assets/9642cb3c-a5f1-45f2-8c16-bdabdd985695)
 
+# Data
+Defining elements (e.g. generators and transformers)
+> ![image](https://github.com/user-attachments/assets/325ffbeb-e9de-4685-a73b-04633d27d6f2)
+
+
 # Useful Videos
 https://www.youtube.com/watch?v=py0a-OKu8Zg&t=47s
 
